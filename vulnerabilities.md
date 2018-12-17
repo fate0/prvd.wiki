@@ -1,0 +1,16 @@
+### DedeCMS
+
+* [dede_archives_do.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_archives_do.php_sqli.html)
+* [dede_article_add.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_article_add.php_body_sqli.html)
+* [dede_article_keywords_make.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_article_keywords_make.php_sqli.html)
+* [dede_article_test_same.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_article_test_same.php_sqli.html)
+* [dede_pm.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_pm.php_sqli.html)
+* [dede_makehtml_rss_action.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_makehtml_rss_action.php_sqli.html)
+* [dede_co_gather_start_action.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_co_gather_start_action.php_sqli.html)
+* [dede_co_export.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_co_export.php_sqli.html)
+* [dede_co_do.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_co_do.php_sqli.html)
+* [dede_content_batchup_action.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_content_batchup_action.php_sqli.html)
+* [dede_makehtml_all.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_makehtml_all.php_sqli.html)
+* [dede_makehtml_archives_action.php SQL Injection](http://static.fatezero.org/blog/other/prvd/dedecms_makehtml_archives_action.php_sqli_1.html)
+* [dede_article_add.php Server Side Request Forgery](http://static.fatezero.org/blog/other/prvd/dedecms_article_add.php_ssrf.html)
+* [dede_co_add.php Server Side Request Forgery](http://static.fatezero.org/blog/other/prvd/dedecms_co_add.php_ssrf.html)
